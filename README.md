@@ -1,4 +1,4 @@
-# THIS PROJECT IS BASE ON ARCHIVED INTEL MOC ADDING A 1 Bit portal buffer to create a portal rasterization for complex frustum culling
+# THIS PROJECT IS BASE ON ARCHIVED INTEL MOC FEATURING A 1 Bit portal buffer to rasterize portals for complex frustum culling
 Intel will not provide or guarantee development of or support for this project, including but not limited to, maintenance, bug fixes, new releases or updates.  
 Patches to this project are no longer accepted by Intel.  
  If you have an ongoing need to use this project, are interested in independently developing it, or would like to maintain patches for the community, please create your own fork of the project.  
